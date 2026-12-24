@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>For Heather</title>
+<meta name="claude:search" content="A love letter page for Heather. Open the envelope to part watercolor curtains and see a days-together counter, polaroid photos and a letter.">
+<link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#8e1f3f;--rose:#d4647f;--blush:#f4c6c8;--water:#bcdde0;--paper:#fbf1ea;--ink:#4a1a28}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:500 21px/1.6 'Cormorant Garamond',serif;color:var(--ink);background:linear-gradient(var(--paper) 0,#f9e3e1 50%,var(--paper));overflow-x:hidden;text-align:center}
+body.shut{overflow:hidden;height:100vh}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:30;opacity:.3;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .6 0 0 0 0 .4 0 0 0 0 .4 0 0 0 .4 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,.hand{font-family:'Nothing You Could Do',cursive;color:var(--wine);font-weight:400}
+h1{font-size:clamp(52px,14vw,100px);line-height:1.25}h2{font-size:34px;margin:70px 0 24px}
+.curtain{position:fixed;top:0;bottom:0;width:51%;z-index:10;transition:transform 2.2s cubic-bezier(.7,0,.25,1);background:repeating-linear-gradient(92deg,#f6cdd0 0,#e9a3ad 26px,#f8d6d5 55px,#efb4bb 83px)}
+.l{left:0;border-right:9px solid var(--wine)}.r{right:0;border-left:9px solid var(--wine)}
+.open .l{transform:translateX(-104%)}.open .r{transform:translateX(104%)}
+#mail{-webkit-text-stroke:7px #fff;paint-order:stroke fill;font-weight:700;position:fixed;z-index:11;inset:0;margin:auto;width:min(340px,82vw);height:340px;border:0;background:none;cursor:pointer;font:34px 'Nothing You Could Do',cursive;color:var(--wine);transition:opacity .5s,transform .5s}
+#mail img{width:100%;max-height:260px;object-fit:contain;filter:drop-shadow(0 8px 10px #8e1f3f44);animation:bob 2.6s ease-in-out infinite}
+#mail:focus-visible{outline:3px dashed var(--wine)}.open #mail{opacity:0;transform:scale(1.4);pointer-events:none}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-2deg)}}
+header{position:relative;padding:110px 20px 30px}
+.side{position:absolute;z-index:-1;top:0;pointer-events:none;width:min(300px,36vw)}.side.a{right:0}.side.b{left:0;transform:scaleX(-1)}
+.bow{width:110px}
+main{max-width:900px;margin:auto;padding:0 18px 60px}
+.spiral{position:relative;width:min(560px,100%);aspect-ratio:1;margin:30px auto}
+.ring{position:absolute;inset:0;animation:spin 90s linear infinite}.ring img{position:absolute;translate:-50% -50%}
+@keyframes spin{to{rotate:360deg}}
+.count{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#days{font:clamp(70px,18vw,110px)/1.1 'Nothing You Could Do',cursive;color:var(--wine)}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:48px 36px}
+figure{background:#fffdf9;padding:10px 10px 6px;width:min(250px,44vw);box-shadow:0 6px 16px #4a1a2833;rotate:-3deg;transition:.3s;position:relative;cursor:pointer}
+figure:nth-child(even){rotate:3deg}figure:nth-child(3n){rotate:-1deg}
+figure:hover,figure.big{rotate:0deg;scale:1.08;z-index:2}
+figure:before{content:"";position:absolute;top:-10px;left:35%;width:30%;height:22px;background:#e9a3adaa}
+figure img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+figcaption{font:19px/1.4 'Nothing You Could Do',cursive;padding-top:6px}
+.letter{background:#fffaf4;max-width:620px;margin:80px auto 40px;padding:40px 28px;border:2px solid var(--wine);outline:6px solid var(--blush);text-align:left}
+.letter p{margin-bottom:14px}
+#song{font:24px 'Nothing You Could Do',cursive;background:var(--wine);color:#fff;border:0;border-radius:40px;padding:10px 28px;cursor:pointer}
+.swans{display:flex;justify-content:center;gap:10px;margin-bottom:28px}.swans svg{width:110px}.swans svg+svg{transform:scaleX(-1)}
+html{scroll-behavior:smooth}
+.rv{opacity:0;translate:0 50px}.rv,figure.rv{transition:opacity .9s,translate .9s cubic-bezier(.2,.7,.2,1),rotate .3s,scale .3s}.rv.in{opacity:1;translate:0 0}
+.meet{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:30px}
+.env{position:relative;width:min(380px,92vw);container-type:inline-size}.env>img{width:100%;display:block}
+.env div{position:absolute;left:17%;right:17%;top:4%;height:43%;display:flex;flex-direction:column;justify-content:center;font:500 4.6cqw/1.45 'Cormorant Garamond',serif}
+#hang{position:fixed;z-index:8;inset:0;pointer-events:none}
+#cake{border:0;background:none;cursor:pointer;position:relative}#cake img{width:150px;display:block}
+#cake.go img{animation:jelly .6s}
+@keyframes jelly{30%{scale:1.2 .8}60%{scale:.9 1.1}}
+.pop{position:fixed;z-index:20;pointer-events:none;font-size:26px;color:var(--rose)}
+#hint{position:absolute;right:8px;top:300px;width:130px;font-size:17px;text-shadow:0 0 6px #fff,0 0 6px #fff}
+#hang canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#tape{position:absolute;left:0;top:0;width:clamp(100px,28vw,140px);pointer-events:auto;padding:0;border:0;background:none;cursor:grab;touch-action:none;filter:drop-shadow(0 8px 8px #4a1a2844)}
+#tape img{width:100%;display:block;pointer-events:none}
+#tape i{position:absolute;top:45.6%;width:10%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:repeating-conic-gradient(#d4647f 0 20deg,#fff 0 60deg);animation:spin 3s linear infinite paused}
+#tape.on i{animation-play-state:running}
+.swans img{width:150px}.swans img:first-child{transform:scaleX(-1)}
+header,main{position:relative;z-index:1}
+#snow,#heart{position:fixed;pointer-events:none}#snow{inset:0;width:100%;height:100%;z-index:0}
+#heart{left:0;top:0;z-index:29;font-size:30px;line-height:1;color:var(--rose);opacity:0;transition:opacity .3s;text-shadow:0 0 6px #fff}
+.note{container-type:inline-size;max-width:620px;margin:120px auto 40px;position:relative;text-align:left}
+.paper{position:relative;min-height:78cqw}.paper>img{position:absolute;left:0;top:0;width:100%}.paper>img.bot{top:auto;bottom:0}
+.paper:before{content:"";position:absolute;left:0;right:0;top:50.15cqw;bottom:5.87cqw;background:url(img/fmid.webp) top/100% auto repeat-y}
+.words{position:relative;padding:36cqw 12cqw 12cqw;font-size:clamp(18px,4cqw,22px)}.words p{margin-bottom:12px}
+#cat{position:absolute;right:2%;top:-90px;z-index:2;border:0;background:none;cursor:pointer;width:clamp(100px,28cqw,160px)}#cat img{width:100%;display:block}#cat.go img{animation:jelly .6s}
+figure,figure.rv{padding:0;background:none;box-shadow:none;perspective:900px;margin-top:22px}
+figure:before{display:none}
+.card{position:relative;transform-style:preserve-3d;transition:transform .7s}.flipped .card{transform:rotateY(180deg)}
+.face{background:#fffdf9;padding:10px 10px 6px;box-shadow:0 6px 16px #4a1a2833;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.back{position:absolute;inset:0;transform:rotateY(180deg);display:flex;align-items:center;justify-content:center;padding:16px;font:clamp(17px,4.5vw,22px)/1.5 'Nothing You Could Do',cursive;color:var(--wine)}
+figure .pin{position:absolute;z-index:2;left:50%;top:-30px;translate:-50%;width:62px;height:62px;aspect-ratio:auto;object-fit:contain;pointer-events:none}
+.side{cursor:pointer}header .side{z-index:0;pointer-events:auto}header h1,header p{position:relative;z-index:1;pointer-events:none}
+header .bow{position:relative;z-index:1;cursor:pointer}.env{cursor:pointer}.go2{animation:jelly .6s}
+.favs{position:relative;width:min(520px,100%);aspect-ratio:601/384;margin:30px auto 120px;cursor:pointer}
+.favs:before,.favs:after,.fav{content:"";position:absolute;inset:0;background:url(img/lace.webp) center/100% 100% no-repeat}
+.favs:before{rotate:-5deg}.favs:after{rotate:4deg}
+.fav{z-index:1;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:8% 10% 7%}
+.fav h3{margin:auto;font:400 clamp(28px,8vw,44px)/1.35 'Nothing You Could Do',cursive;color:var(--wine)}.fav p{margin:auto}.fav small{font-size:17px;color:var(--rose)}
+.fav p{font:clamp(21px,5.5vw,34px)/1.35 'Nothing You Could Do',cursive;color:var(--wine)}
+dialog{margin:auto;max-width:min(440px,88vw);padding:32px 26px;border:2px solid var(--wine);outline:6px solid var(--blush);background:#fffaf4;color:var(--ink);text-align:left;font-size:23px;cursor:pointer}
+dialog p{margin-bottom:12px}dialog::backdrop{background:#4a1a2899}
+#gift{display:block;margin:110px auto 100px;border:0;background:none;cursor:pointer;font:30px 'Nothing You Could Do',cursive;color:var(--wine)}
+#gift[hidden]{display:none}#gift img{display:block;width:min(240px,62vw);animation:eager 1.4s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes eager{0%,45%,100%{transform:none}52%{transform:rotate(-9deg) scale(1.04)}60%{transform:rotate(9deg) translateY(-12px)}68%{transform:rotate(-7deg)}76%{transform:rotate(7deg) translateY(-6px)}84%{transform:rotate(-3deg)}}
+.tap{position:fixed;z-index:40;pointer-events:none;translate:-50% -50%}
+#hang canvas,#hint{transition:opacity .3s}
+@media(max-width:560px){#hang.mini canvas,#hang.mini #hint{opacity:0}
+#hang.mini #tape{left:auto;top:auto;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));width:60px;transform:none!important;cursor:pointer}}
+@media(max-width:560px){.grid{gap:44px 16px}.grid figure{width:calc(50% - 10px)}.grid .back{padding:8px;font-size:15px;line-height:1.35}.grid figure .pin{width:48px;height:48px;top:-24px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body class="shut">
+<canvas id="snow" aria-hidden="true"></canvas><span id="heart" aria-hidden="true">♥</span><div class="curtain l"></div><div class="curtain r"></div>
+<div id="hang"><canvas></canvas><button id="tape" aria-label="Play or pause our song"><img src="img/tape.webp" alt=""><i style="left:29.4%"></i><i style="left:71%"></i></button><p class="hand" id="hint">tap for our song</p></div>
+<button id="mail"><img src="img/mail.webp" alt="Pink envelope">you’ve got mail, Heather</button>
+<header>
+<img class="side a" src="img/curtain.webp" alt=""><img class="side b" src="img/curtain.webp" alt="">
+
+<img class="bow" src="img/bow.webp" alt="">
+<p class="hand">to my pretty wife,</p><h1>Heather</h1>
+</header>
+<main>
+<div class="spiral"><div class="ring" id="ring"></div><div class="count"><p class="hand">us, for</p><div id="days">0</div><p>days</p><p id="clock"></p><p><i>since October 29, 2026</i></p></div></div>
+<button id="cake" aria-label="Tap the cake"><img src="img/cake.webp" alt=""></button><p class="hand" id="wish" aria-live="polite">tap the cake and make a wish</p><p class="hand" id="next"></p>
+<h2>the day we first met</h2>
+<div class="meet"><figure><img src="img/p8.jpg" alt="Our photobooth strips" loading="lazy"><figcaption>our first photobooth</figcaption></figure>
+<div class="env"><img src="img/env.webp" alt=""><div><p class="hand">Heather,</p><p>My first photobooth and I get to spend it with you, how lucky am I for that? We will be getting one each month this 2027</p><p class="hand">Lee</p></div></div></div>
+<h2>us, in polaroids</h2><p class="hand">tap one to flip it</p><div class="grid" id="grid"></div>
+<button id="gift" aria-label="Open your gift"><img src="img/gift.webp" alt="A pink gift box"><span>open me!</span></button>
+<section class="note" hidden><button id="cat" aria-label="Pet the cat"><img src="img/cat.webp" alt="A white cat with pink bows"></button><div class="paper"><img src="img/ftop.webp" alt=""><img class="bot" src="img/fbot.webp" alt=""><div class="words"><p class="hand">Dear Heather,</p><p>The year is about to end, but our story is just getting started.</p><p>Not gonna lie, I was shooting my shot and hoping you’d know I was serious. Now look at us. My first photobooth, my first Avengers on the big screen, my first Buldak (not bad, I’m starting to like it na heh), my first Haru Studio where I was trying so hard not to look nervous. I keep having firsts, and you’re in all of them.</p><p>But I like the ordinary stuff just as much. Calling you 24/7, watching you cook or do your makeup on FaceTime, staying up all night on a movie, you watching me play my games. Even just waiting in line is fun when it’s you beside me.</p><p>I’m one hell of a lucky guy to have you as my Christmas present. Maybe Santa knew I don’t ask for much, so he found me the best girl he could. I couldn’t ask for anything better than waking up knowing I get to see those cute cheeks of yours every day.</p><p>As Peter said, “You have my heart. Do whatever you want with it.” From takoyaki to Buldak, I only want you, Heather.</p><p>Here’s to our first Christmas, a photobooth every month this 2027, and all the years after that. I love you, baby.</p><p class="hand">with love, Lee</p></div></div></section>
+<audio id="audio" src="song.mp3" loop></audio>
+<section class="favs" id="favs" aria-live="polite"><div class="fav"><h3>My favorite things we do</h3><p id="favtext" hidden></p><small>tap me</small></div></section>
+<div class="swans"><img src="img/swan.webp" alt="Swan"><img src="img/swan.webp" alt=""></div>
+<p class="hand">xoxo, Lee</p>
+</main>
+<dialog id="read"></dialog>
+<script>
+const $=id=>document.getElementById(id);
+// EDIT YOUR POLAROID NOTES HERE (same order as the captions)
+const notes=["Actually my first time watching avengers on the big screen, and it was worth the wait :)", "You know what? not bad im starting to like it na heh", "First time ko man to, was it halata na I was nervous?", "It was me shooting my shot at you to lyk im serious", "Take your time, I like watching you doing your own thing baby", "I really love those cheeks of yours", "You really are my best part baby", "Where it all started. I’m keeping these.", "Let me hold you like this forever my love", "Waiting is easy when it’s with you.", "It was a nice view but I had the better one beside me", "This smile gets me every time."];
+const caps=["Avengers Doomsday", "First Time Buldak", "Haru Studio", "Sure Thing", "Window Shopping", "Cheeks", "Best Part", "photo strips, kept", "Us", "waiting...", "U-Week together", "that smile"];
+caps.forEach((c,i)=>{if(i===7)return;const f=document.createElement('figure');f.innerHTML=`<img src="img/p${i+1}.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption>`;$('grid').append(f)});
+for(let i=0;i<26;i++){const m=new Image(),a=i*.62,r=(33+i*.65)*.9,s=(9+i*.22)*.9;m.src=`img/f${i%6+1}.webp`;m.alt='';m.style.cssText=`left:${50+r*Math.cos(a)}%;top:${50+r*Math.sin(a)}%;width:${s}%`;$('ring').append(m)}
+const start=new Date('2026-10-29T00:00:00+08:00');
+function tick(){const n=new Date(),s=Math.max(0,Math.floor((n-start)/1000));$('days').textContent=Math.floor(s/86400);
+$('clock').textContent=`${Math.floor(s/3600)%24}h ${Math.floor(s/60)%60}m ${s%60}s`;
+const today=new Date(n.getFullYear(),n.getMonth(),n.getDate());const monthsary=m=>new Date(n.getFullYear(),m,Math.min(29,new Date(n.getFullYear(),m+1,0).getDate()));let d=monthsary(n.getMonth());if(d<today)d=monthsary(n.getMonth()+1);
+const left=Math.round((d-today)/864e5);$('next').textContent=left?`${left} day${left>1?'s':''} until our next monthsary`:'happy monthsary, my love!'}
+tick();setInterval(tick,1000);
+document.querySelectorAll('figure').forEach((f,i)=>{const img=f.querySelector('img'),n=Number(img.getAttribute('src').match(/p(\d+)/)[1])-1;
+const card=document.createElement('div'),front=document.createElement('div'),back=document.createElement('div'),pin=new Image();
+card.className='card';front.className='face';back.className='face back';front.append(...f.childNodes);back.textContent=notes[n];card.append(front,back);
+pin.className='pin';pin.src=`img/pin${i%5}.webp`;pin.alt='';f.append(card,pin);f.tabIndex=0;
+f.onclick=()=>f.classList.toggle('flipped');f.onkeydown=e=>{if(e.key==='Enter')f.click()}});
+const au=$('audio'),tape=$('tape');
+au.onplay=()=>tape.classList.add('on');au.onpause=()=>tape.classList.remove('on');
+const toggle=()=>au.paused?au.play().catch(()=>$('hint').textContent='the song isn’t added yet'):au.pause();
+$('mail').onclick=()=>{document.body.classList.add('open');au.play().catch(()=>{});setTimeout(()=>{document.body.classList.remove('shut');$('mail').hidden=true},2200)};
+const hang=$('hang'),cv=hang.querySelector('canvas'),cx=cv.getContext('2d');
+const btns=[0,1,2,3].map(i=>{const m=new Image();m.src=`img/b${i}.webp`;return m});
+const N=9;let W,TW,TH,seg,ropes,drag=null,moved=0,downX,downY,off,lastY=scrollY;
+const P=(x,y)=>({x,y,px:x,py:y});
+var H,AX;function setup(){W=hang.clientWidth;H=hang.clientHeight;TW=tape.offsetWidth;TH=TW*.63;const d=devicePixelRatio||1;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);cx.imageSmoothingQuality='high';seg=210/(N-1);
+ropes=[-1,1].map(k=>Array.from({length:N},(_,i)=>P((AX=W-TW*.45-45)+k*TW*.45,i*seg-20)))}
+function link(a,b,len,wa,wb){const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,f=(d-len)/d/(wa+wb||1);a.x+=dx*f*wa;a.y+=dy*f*wa;b.x-=dx*f*wb;b.y-=dy*f*wb}
+function step(){const [L,R]=ropes,a=L[N-1],b=R[N-1];
+ropes.forEach(r=>r.forEach((p,i)=>{if(!i)return;const vx=(p.x-p.px)*.985,vy=(p.y-p.py)*.985;p.px=p.x;p.py=p.y;p.x+=vx;p.y+=vy+(i==N-1?.7:.4)}));
+for(let n=0;n<25;n++){if(drag){const mx=(a.x+b.x)/2,my=(a.y+b.y)/2,dx=(drag.x-mx)*.2,dy=(drag.y-my)*.2;a.x+=dx;a.y+=dy;b.x+=dx;b.y+=dy}
+ropes.forEach((r,k)=>{r[0].x=AX+(k?1:-1)*TW*.45;r[0].y=-20;for(let i=1;i<N;i++)link(r[i-1],r[i],seg,i>1?1:0,1)});link(a,b,TW*.9,1,1)}
+cx.clearRect(0,0,W,H);
+ropes.forEach((r,k)=>{cx.strokeStyle='#8e1f3f';cx.beginPath();r.forEach(p=>cx.lineTo(p.x,p.y));cx.stroke();
+for(let i=0;i<N-1;i++){const p=r[i],q=r[i+1],m=btns[(i+k*2)%4];if(m.complete)cx.drawImage(m,(p.x+q.x)/2-17,(p.y+q.y)/2-17,34,34*m.height/(m.width||1))}});
+const ang=Math.atan2(b.y-a.y,b.x-a.x);
+tape.style.transformOrigin='50% 8%';tape.style.transform=`translate(${(a.x+b.x)/2-TW/2}px,${(a.y+b.y)/2-TH*.08}px) rotate(${ang}rad)`;
+requestAnimationFrame(step)}
+const at=e=>{const r=hang.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
+tape.onpointerdown=e=>{tape.setPointerCapture(e.pointerId);const p=at(e),a=ropes[0][N-1],b=ropes[1][N-1];off={x:(a.x+b.x)/2-p.x,y:(a.y+b.y)/2-p.y};drag={x:p.x+off.x,y:p.y+off.y};downX=e.clientX;downY=e.clientY;moved=0};
+tape.onpointermove=e=>{if(!drag)return;const p=at(e);drag={x:p.x+off.x,y:p.y+off.y};moved=Math.max(moved,Math.hypot(e.clientX-downX,e.clientY-downY))};
+tape.onpointerup=()=>{drag=null;if(moved<8)toggle()};tape.onpointercancel=()=>drag=null;
+tape.onclick=e=>{if(!e.detail)toggle()};
+addEventListener('scroll',()=>{hang.classList.toggle('mini',scrollY>200);const d=Math.max(-40,Math.min(40,scrollY-lastY));lastY=scrollY;ropes[0][N-1].x+=d*.08;ropes[1][N-1].x+=d*.08},{passive:true});
+addEventListener('resize',()=>{if(hang.clientWidth!==W)setup();else{H=hang.clientHeight;const d=devicePixelRatio||1;cv.height=H*d;cx.setTransform(d,0,0,d,0,0)}});setup();step();
+const wishes=["Wishing for more monthsaries with you", "One more wish for your cute cheeks", "Mine, first slice heh", "Early happy monthsary, my love", "Belated Happy Birthday HAHA!"];let w=0;
+$('cake').onclick=()=>{const c=$('cake'),r=c.getBoundingClientRect();c.classList.remove('go');void c.offsetWidth;c.classList.add('go');$('wish').textContent=wishes[w++%wishes.length];
+for(let i=0;i<22;i++){const e=document.createElement('span');e.className='pop';e.textContent=['♥','✿','❀'][i%3];e.style.left=r.left+r.width/2+'px';e.style.top=r.top+20+'px';document.body.append(e);
+e.animate([{transform:'none',opacity:1},{transform:`translate(${Math.random()*260-130}px,${-60-Math.random()*150}px) rotate(${Math.random()*360}deg)`,opacity:1,offset:.6},{transform:`translate(${Math.random()*300-150}px,60px)`,opacity:0}],{duration:1400,easing:'ease-out'}).onfinish=()=>e.remove()}};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('main h2,figure,.env,.swans,.spiral').forEach(el=>{el.classList.add('rv');io.observe(el)});
+const sc=$('snow'),sx=sc.getContext('2d');let flakes=[],sw=0,sh=0,last=0;
+function sprite(crystal){const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d');g.translate(32,32);
+const halo=g.createRadialGradient(0,0,0,0,0,32);halo.addColorStop(0,crystal?'rgba(212,100,127,.22)':'#fff');halo.addColorStop(.35,crystal?'rgba(212,100,127,.12)':'rgba(255,255,255,.95)');halo.addColorStop(.6,'rgba(226,128,152,.28)');halo.addColorStop(1,'rgba(226,128,152,0)');
+g.fillStyle=halo;g.fillRect(-32,-32,64,64);if(!crystal)return c;
+g.lineCap='round';for(const [col,wd] of [['#d98097',7],['#fff',3.5]]){g.strokeStyle=col;g.lineWidth=wd;for(let k=0;k<6;k++){g.beginPath();g.moveTo(0,0);g.lineTo(0,-25);g.moveTo(-7,-22);g.lineTo(0,-15);g.lineTo(7,-22);g.stroke();g.rotate(Math.PI/3)}}return c}
+const dot=sprite(false),star=sprite(true);
+function flake(i){const near=i%9===0,z=Math.random();return{x:Math.random()*sw,y:Math.random()*sh,img:near?star:dot,size:near?16+z*14:6+z*z*14,v:near?.55+z*.35:.25+z*.6,a:near?.9:.45+z*.5,p:Math.random()*7,spin:(Math.random()-.5)*.012,rot:Math.random()*7}}
+function snowSize(){const d=Math.min(devicePixelRatio||1,2),w=innerWidth,h=innerHeight,fresh=w!==sw;sw=w;sh=h;sc.width=w*d;sc.height=h*d;sx.setTransform(d,0,0,d,0,0);if(fresh)flakes=Array.from({length:Math.round(Math.min(130,w/7))},(_,i)=>flake(i))}
+function snow(t){const k=Math.min(3,(t-last)/16.7||1);last=t;sx.clearRect(0,0,sw,sh);
+flakes.forEach(f=>{f.y+=f.v*k;f.x+=(Math.sin(t/1600+f.p)*.35+Math.sin(t/5000)*.2)*k;f.rot+=f.spin*k;
+if(f.y>sh+20){f.y=-20;f.x=Math.random()*sw}if(f.x<-20)f.x=sw+20;else if(f.x>sw+20)f.x=-20;
+sx.globalAlpha=f.a*(.85+.15*Math.sin(t/700+f.p*3));sx.save();sx.translate(f.x,f.y);sx.rotate(f.rot);sx.drawImage(f.img,-f.size/2,-f.size/2,f.size,f.size);sx.restore()});requestAnimationFrame(snow)}
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){snowSize();addEventListener('resize',snowSize);requestAnimationFrame(snow)}
+const heart=$('heart');let tx=0,ty=0,hx=0,hy=0,idle;
+function aim(x,y){if(heart.style.opacity!=='1'){hx=x;hy=y}tx=x;ty=y;heart.style.opacity='1';clearTimeout(idle);idle=setTimeout(()=>heart.style.opacity='0',1500)}
+addEventListener('pointermove',e=>aim(e.clientX,e.clientY),{passive:true});
+['touchstart','touchmove'].forEach(n=>addEventListener(n,e=>aim(e.touches[0].clientX,e.touches[0].clientY),{passive:true}));
+(function follow(){hx+=(tx-hx)*.2;hy+=(ty-hy)*.2;heart.style.transform=`translate(${hx+10}px,${hy+8}px)`;requestAnimationFrame(follow)})();
+$('cat').onclick=()=>{const c=$('cat');c.classList.remove('go');void c.offsetWidth;c.classList.add('go')};
+function burst(el){const r=el.getBoundingClientRect();el.classList.remove('go2');void el.offsetWidth;el.classList.add('go2');
+for(let i=0;i<16;i++){const e=document.createElement('span');e.className='pop';e.textContent=['\u2665','\u273f'][i%2];e.style.left=r.left+r.width/2+'px';e.style.top=r.top+r.height/2+'px';document.body.append(e);
+e.animate([{opacity:1},{transform:`translate(${Math.random()*240-120}px,${Math.random()*200-130}px)`,opacity:0}],{duration:1100,easing:'ease-out'}).onfinish=()=>e.remove()}}
+const act=(el,fn)=>{el.tabIndex=0;el.setAttribute('role','button');el.onclick=()=>fn(el);el.onkeydown=e=>{if(e.key==='Enter')fn(el)}};
+let peek=false;
+document.querySelectorAll('.side').forEach(c=>act(c,()=>{if(peek)return;peek=true;document.body.classList.remove('open');setTimeout(()=>{document.body.classList.add('open');peek=false},2500)}));
+act(document.querySelector('.bow'),burst);
+const read=$('read');read.onclick=()=>read.close();
+act(document.querySelector('.env'),el=>{read.innerHTML=el.querySelector('div').innerHTML;read.showModal()});
+const favs=['Eating together', 'Spontaneous trips to Ayala Mall', 'Playing Roblox together', 'Calling each other 24/7', 'Watching you cook on FaceTime', 'Watching you do your makeup on FaceTime', 'Screensharing TikToks', 'Staying up all night watching movies on FaceTime', 'You watching me play my games', 'Seeing you play with your friends'];let fi=-1,busy=false;
+function nextFav(){if(busy)return;busy=true;const c=document.querySelector('.fav');
+c.animate([{transform:'none',opacity:1},{transform:'translateX(65%) rotate(12deg)',opacity:0}],{duration:320,easing:'ease-in'}).onfinish=()=>{fi=(fi+2)%(favs.length+1)-1;c.querySelector('h3').hidden=fi>=0;$('favtext').hidden=fi<0;$('favtext').textContent=favs[fi]||'';
+c.animate([{transform:'scale(.9) rotate(-5deg)',opacity:0},{transform:'none',opacity:1}],{duration:320,easing:'ease-out'}).onfinish=()=>busy=false}}
+act($('favs'),nextFav);
+$('gift').onclick=()=>{const g=$('gift'),n=document.querySelector('.note');burst(g);g.disabled=true;
+g.animate([{transform:'none',opacity:1},{transform:'scale(1.35)',opacity:0}],{duration:450,easing:'ease-in'}).onfinish=()=>{g.hidden=true;n.hidden=false;
+n.animate([{transform:'translateY(-60px) scale(.15) rotate(-8deg)',opacity:0},{transform:'scale(1.06) rotate(2deg)',opacity:1,offset:.7},{transform:'none',opacity:1}],{duration:800,easing:'ease-out'});
+setTimeout(()=>n.scrollIntoView({behavior:'smooth',block:'start'}),850)}};
+let down;addEventListener('pointerdown',e=>down={x:e.clientX,y:e.clientY},true);
+addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down.x,e.clientY-down.y)>10)return;[[-30,-26,28],[28,-40,38],[-4,-62,22]].forEach(([dx,dy,size],k)=>{const i=new Image();i.src=`img/h${k}.webp`;i.alt='';i.className='tap';i.style.cssText=`left:${e.clientX}px;top:${e.clientY}px;width:${size}px`;document.body.append(i);
+i.animate([{transform:'scale(.2)',opacity:0},{transform:`translate(${dx}px,${dy}px) scale(1.2)`,opacity:1,offset:.4},{transform:`translate(${dx*1.3}px,${dy*1.5}px) scale(.9)`,opacity:0}],{duration:750,easing:'ease-out'}).onfinish=()=>i.remove()})},true);
+</script></body></html>
